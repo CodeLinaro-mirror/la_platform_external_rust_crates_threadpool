@@ -1,3 +1,5 @@
 {
-    "run": true
+  "dependencies": true,
+  "device": true,
+  "run": true
 }
